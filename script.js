@@ -1,4 +1,3 @@
-
 // Employee array
 let value1 = [
   { id: 1, name: "sanjeev", position: "react", salary: 25000 },
@@ -20,8 +19,6 @@ document.getElementById("arrayvalue").innerHTML =
     `).join("");
 // MAP - Display employee names
 btn4.addEventListener("click", function () {
-
-
 
   let result = value1.myMap(value => value.name);
   document.getElementById("arrayoutput").textContent =
@@ -46,7 +43,7 @@ btn3.addEventListener("click", function () {
   document.getElementById("arrayoutput2").textContent = total;
 });
 // ---------------------------------------------------------------------------------
-// Lexical Scope is  function can access the variable in out side the function  
+// Lexical Scope 
 const nameInput = document.getElementById("nameInput");
 const lexicalBtn = document.getElementById("lexicalBtn");
 const lexicalOutput = document.getElementById("lexicalOutput");
@@ -177,9 +174,7 @@ let value4 = {
 };
 
 let copys = structuredClone(value4);
-
 copys.address.city = "Chennai";
-
 console.log(value4.address.city);
 console.log(copys.address.city);
 // --------------------------------------------------------------------------------------------
